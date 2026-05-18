@@ -146,7 +146,7 @@
     ],
     "jne_url_plan": "https://mpesije.jne.gob.pe/docs/72576403-804a-4f28-85d3-bf4c7e648667.pdf",
     "jne_bienes": {
-      "total_bienes_pen": 15113167.06,
+      "total_bienes_pen": 15113167.060000002,
       "total_ingresos_anuales_pen": 9836766,
       "bienes_inmuebles": [
         {
@@ -252,6 +252,346 @@
       ],
       "bienes_muebles": [
         {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ1830F — C8W966",
+          "valor_pen": 25000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ6796 — C8W967",
+          "valor_pen": 25000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA HIGER. MODELO KLQ6796, AÑO 2012 — C8W968",
+          "valor_pen": 100702,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA HIGER. MODELO KLQ6796 — C8X950",
+          "valor_pen": 100702,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ6728G — AFX818",
+          "valor_pen": 25000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ6129GC — AHA728",
+          "valor_pen": 25000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ6129GC — AHA729",
+          "valor_pen": 25000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA: HIGER. MODELO KLQ6728G. AÑO 2012 — AHR828",
+          "valor_pen": 60421.12,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ6728G — AJA705",
+          "valor_pen": 25000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJL924",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM707",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM708",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM709",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM783",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM785",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM786",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM804",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM818",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM802",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM793",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM799",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM828",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM845",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM846",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM847",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM881",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM910",
+          "valor_pen": 30000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA MERCEDES BENZ. MODELO S500L. AÑO 2016 — ARH133",
+          "valor_pen": 160000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORGRIS MICA METALICO. MARCA TOYOTA. MODELO: FORTUNER — AVD543",
+          "valor_pen": 96000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA AUDI: MODELO Q3 DESING 2.0 — AYL423",
+          "valor_pen": 143860,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA LEXUS. MODELO LX AÑO 2018 — BDT031",
+          "valor_pen": 420071.2,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLO AZUL. MARCA RAUDO. MODELO SEVERO RJ — 2502FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 2539FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEERO RD — 2663FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLO AZUL. MARCA RAUDO. MODELO SEVERO RD — 2878FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLO AZUL. MARCA RAUDO. MODELO SEVERO RD — 3172FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 3190FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 3235FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 3509FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 4005FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RJ — 4641FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 4642FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 7480FB",
+          "valor_pen": 10000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR NEGRO MICA. MARCA TOYOTA MODELO FORTUNER — T7I174",
+          "valor_pen": 211142,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR GRIS GRANITE. MARCA BENTLEY MODELO BENTAYGA — CLH508",
+          "valor_pen": 996300,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR NEGRO GRAFITO. MARCA LEXUS  MODELO LX 600 PLUS — CMG518",
+          "valor_pen": 526857.5,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR NEGRO MICA MARCA TOYOTA MODELO FORTUNER — T7X417",
+          "valor_pen": 199851.5,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ921",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ931",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ933",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ935",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ943",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ948",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA809",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA810",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA812",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA814",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA815",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA898",
+          "valor_pen": 145946.6,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR PLATA NEGRO MARCA MERCEDES BENZ MODELO S 580 MAYBACH — CTW024",
+          "valor_pen": 1088255,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY800",
+          "valor_pen": 140533.8,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY801",
+          "valor_pen": 140533.8,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY811",
+          "valor_pen": 140533.8,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY820",
+          "valor_pen": 140533.8,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY823",
+          "valor_pen": 140533.8,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY853",
+          "valor_pen": 140533.8,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY899",
+          "valor_pen": 140533.8,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY942",
+          "valor_pen": 140533.8,
+          "comentario": null
+        },
+        {
           "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFZ720",
           "valor_pen": 140533.8,
           "comentario": null
@@ -272,88 +612,8 @@
           "comentario": null
         },
         {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM783",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA TOYOTA MODELO HILUX — F0J701",
-          "valor_pen": 120482.75,
-          "comentario": null
-        },
-        {
           "descripcion": "REGISTRO DE PROPIEDAD VEHÍCULAR — COLORPLATA VERDE.MARCA TOYOTA. MODELO HILUX — D9T897",
           "valor_pen": 89266.03,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY823",
-          "valor_pen": 140533.8,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — F0J861",
-          "valor_pen": 120482.75,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM799",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY800",
-          "valor_pen": 140533.8,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORGRIS MICA METALICO. MARCA TOYOTA. MODELO: FORTUNER — AVD543",
-          "valor_pen": 96000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 4005FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA TOYOTA MODELO HILUX — F0J765",
-          "valor_pen": 120482.75,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 2539FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 3190FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA TOYOTA MODELO HILUX — F0J937",
-          "valor_pen": 120482.75,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA STILOS. MODELO STILOS — 68278B",
-          "valor_pen": 9000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM804",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM847",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — F0K770",
-          "valor_pen": 120482.75,
           "comentario": null
         },
         {
@@ -517,6 +777,11 @@
           "comentario": null
         },
         {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA TOYOTA MODELO HILUX — F0J701",
+          "valor_pen": 120482.75,
+          "comentario": null
+        },
+        {
           "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — F0J702",
           "valor_pen": 120482.75,
           "comentario": null
@@ -532,6 +797,11 @@
           "comentario": null
         },
         {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA TOYOTA MODELO HILUX — F0J765",
+          "valor_pen": 120482.75,
+          "comentario": null
+        },
+        {
           "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA TOYOTA MODELO HILUX — F0J798",
           "valor_pen": 120482.75,
           "comentario": null
@@ -543,6 +813,11 @@
         },
         {
           "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA TOYOTA MODELO HILUX — F0J860",
+          "valor_pen": 120482.75,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — F0J861",
           "valor_pen": 120482.75,
           "comentario": null
         },
@@ -567,6 +842,11 @@
           "comentario": null
         },
         {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA TOYOTA MODELO HILUX — F0J937",
+          "valor_pen": 120482.75,
+          "comentario": null
+        },
+        {
           "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — F0J938",
           "valor_pen": 120482.75,
           "comentario": null
@@ -578,6 +858,11 @@
         },
         {
           "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA TOYOTA MODELO HILUX — F0K766",
+          "valor_pen": 120482.75,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — F0K770",
           "valor_pen": 120482.75,
           "comentario": null
         },
@@ -707,6 +992,11 @@
           "comentario": null
         },
         {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA STILOS. MODELO STILOS — 68278B",
+          "valor_pen": 9000,
+          "comentario": null
+        },
+        {
           "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA STILOS. MODELO STILOS — 69548B",
           "valor_pen": 9000,
           "comentario": null
@@ -718,6 +1008,11 @@
         },
         {
           "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA STILOS. MODELO STILOS — 79528B",
+          "valor_pen": 9000,
+          "comentario": null
+        },
+        {
+          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA STILOS. MODELO STILOS — 81018B",
           "valor_pen": 9000,
           "comentario": null
         },
@@ -744,301 +1039,6 @@
         {
           "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ6728G — AFV845",
           "valor_pen": 25000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ1830F — C8W966",
-          "valor_pen": 25000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ6796 — C8W967",
-          "valor_pen": 25000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA HIGER. MODELO KLQ6796, AÑO 2012 — C8W968",
-          "valor_pen": 100702,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA HIGER. MODELO KLQ6796 — C8X950",
-          "valor_pen": 100702,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ6728G — AFX818",
-          "valor_pen": 25000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ6129GC — AHA728",
-          "valor_pen": 25000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ6129GC — AHA729",
-          "valor_pen": 25000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA: HIGER. MODELO KLQ6728G. AÑO 2012 — AHR828",
-          "valor_pen": 60421.12,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR: AZUL, ROJO, BLANCO. MARCA:HIGER, MODELO: KLQ6728G — AJA705",
-          "valor_pen": 25000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJL924",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM707",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM708",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM709",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM785",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM786",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM818",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM802",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM793",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM828",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM845",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM846",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM881",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORBLANCO. MARCA TOYOTA MODELO HILUX — AJM910",
-          "valor_pen": 30000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA MERCEDES BENZ. MODELO S500L. AÑO 2016 — ARH133",
-          "valor_pen": 160000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA AUDI: MODELO Q3 DESING 2.0 — AYL423",
-          "valor_pen": 143860,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — MARCA LEXUS. MODELO LX AÑO 2018 — BDT031",
-          "valor_pen": 420071.2,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLO AZUL. MARCA RAUDO. MODELO SEVERO RJ — 2502FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEERO RD — 2663FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLO AZUL. MARCA RAUDO. MODELO SEVERO RD — 2878FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLO AZUL. MARCA RAUDO. MODELO SEVERO RD — 3172FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 3235FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 3509FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RJ — 4641FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 4642FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA STILOS. MODELO STILOS — 81018B",
-          "valor_pen": 9000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLORAZUL. MARCA RAUDO. MODELO SEVERO RD — 7480FB",
-          "valor_pen": 10000,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR NEGRO MICA. MARCA TOYOTA MODELO FORTUNER — T7I174",
-          "valor_pen": 211142,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR GRIS GRANITE. MARCA BENTLEY MODELO BENTAYGA — CLH508",
-          "valor_pen": 996300,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR NEGRO GRAFITO. MARCA LEXUS  MODELO LX 600 PLUS — CMG518",
-          "valor_pen": 526857.5,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR NEGRO MICA MARCA TOYOTA MODELO FORTUNER — T7X417",
-          "valor_pen": 199851.5,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ921",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ931",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ933",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ935",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ943",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TEZ948",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA809",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA810",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA812",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA814",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA815",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — TFA898",
-          "valor_pen": 145946.6,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR PLATA NEGRO MARCA MERCEDES BENZ MODELO S 580 MAYBACH — CTW024",
-          "valor_pen": 1088255,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY801",
-          "valor_pen": 140533.8,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY811",
-          "valor_pen": 140533.8,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY820",
-          "valor_pen": 140533.8,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY853",
-          "valor_pen": 140533.8,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY899",
-          "valor_pen": 140533.8,
-          "comentario": null
-        },
-        {
-          "descripcion": "REGISTRO DE PROPIEDAD VEHICULAR — COLOR BLANCO MARCA TOYOTA MODELO HILUX — CFY942",
-          "valor_pen": 140533.8,
           "comentario": null
         }
       ],
