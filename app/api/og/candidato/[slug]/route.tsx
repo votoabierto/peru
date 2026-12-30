@@ -1,8 +1,7 @@
-import { ImageResponse } from '@vercel/og'
+import { ImageResponse } from 'next/og'
 import { NextRequest } from 'next/server'
 import candidatesJson from '@/data/candidates.json'
 
-export const runtime = 'edge'
 
 type CandidateData = {
   slug: string
@@ -48,7 +47,7 @@ export async function GET(
           </span>
         </div>
       ),
-      { width: 1200, height: 1200 }
+      { width: 1200, height: 1200, headers: { 'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=604800' } }
     )
   }
 
@@ -247,6 +246,6 @@ export async function GET(
         </div>
       </div>
     ),
-    { width: 1200, height: 1200 }
+    { width: 1200, height: 1200, headers: { 'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=604800' } }
   )
 }

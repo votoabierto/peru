@@ -20,7 +20,7 @@ export default function CandidateNews({ slug }: Props) {
 
   useEffect(() => {
     fetch(`/api/candidatos/${slug}/noticias`)
-      .then(res => res.json())
+      .then(res => res.json() as Promise<{ news?: NewsItem[] }>)
       .then(data => setNews(data.news || []))
       .catch(() => setNews([]))
       .finally(() => setLoading(false))

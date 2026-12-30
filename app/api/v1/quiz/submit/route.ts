@@ -18,7 +18,16 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       ?? request.headers.get('x-real-ip')
       ?? 'unknown'
 
-    const body = await request.json()
+    const body = (await request.json()) as {
+      answers?: Record<string, unknown>
+      economic_score?: number
+      social_score?: number
+      institutions_score?: number
+      top_match_candidate_id?: string
+      top_match_score?: number
+      completed_seconds?: number
+      department?: string
+    }
     const {
       answers,
       economic_score,

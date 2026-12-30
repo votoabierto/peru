@@ -1,7 +1,6 @@
-import { ImageResponse } from '@vercel/og'
+import { ImageResponse } from 'next/og'
 import { NextRequest } from 'next/server'
 
-export const runtime = 'edge'
 
 const CANDIDATES_EDGE: { slug: string; full_name: string; party: string; abbreviation: string }[] = [
   { slug: 'keiko-fujimori', full_name: 'Keiko Fujimori', party: 'Fuerza Popular', abbreviation: 'FP' },
@@ -131,7 +130,7 @@ export async function GET(req: NextRequest) {
           </div>
         </div>
       ),
-      { width: 1200, height: 630 }
+      { width: 1200, height: 630, headers: { 'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=604800' } }
     )
   }
 
@@ -230,6 +229,6 @@ export async function GET(req: NextRequest) {
         </div>
       </div>
     ),
-    { width: 1200, height: 630 }
+    { width: 1200, height: 630, headers: { 'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=604800' } }
   )
 }

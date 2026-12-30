@@ -1,8 +1,7 @@
-import { ImageResponse } from '@vercel/og'
+import { ImageResponse } from 'next/og'
 import { NextRequest } from 'next/server'
 import candidatePositionsData from '@/data/candidate-positions.json'
 
-export const runtime = 'edge'
 
 type CandidatePosition = {
   candidate_id: string
@@ -62,7 +61,7 @@ export async function GET(req: NextRequest) {
           <span style={{ color: '#777777', fontSize: '24px', marginTop: '16px' }}>VotoAbierto.pe</span>
         </div>
       ),
-      { width: 1200, height: 630 }
+      { width: 1200, height: 630, headers: { 'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=604800' } }
     )
   }
 
@@ -74,7 +73,7 @@ export async function GET(req: NextRequest) {
           <span style={{ color: '#1A56A0', fontSize: '48px', fontWeight: 'bold' }}>VotoAbierto.pe</span>
         </div>
       ),
-      { width: 1200, height: 630 }
+      { width: 1200, height: 630, headers: { 'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=604800' } }
     )
   }
 
@@ -206,6 +205,6 @@ export async function GET(req: NextRequest) {
         </div>
       </div>
     ),
-    { width: 1200, height: 630 }
+    { width: 1200, height: 630, headers: { 'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=604800' } }
   )
 }
