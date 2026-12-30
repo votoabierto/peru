@@ -3,7 +3,7 @@ import { getSupabaseClient, isSupabaseConfigured } from '@/lib/supabase'
 
 export async function POST(req: NextRequest): Promise<NextResponse> {
   try {
-    const body = await req.json()
+    const body = (await req.json()) as { tipo?: string; descripcion?: string; fuente_url?: string; page_url?: string; candidate_slug?: string }
     const { tipo, descripcion, fuente_url, page_url, candidate_slug } = body
 
     if (!tipo || !descripcion) {

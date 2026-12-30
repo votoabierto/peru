@@ -48,7 +48,7 @@ export default function AdminContribuciones() {
         setAuthenticated(false)
         return
       }
-      const data = await res.json()
+      const data = (await res.json()) as { contributions?: Contribution[] }
       setContributions(data.contributions || [])
       setAuthenticated(true)
     } catch {
@@ -74,7 +74,7 @@ export default function AdminContribuciones() {
       setAuthenticated(true)
       fetchContributions()
     } else {
-      const data = await res.json()
+      const data = (await res.json()) as { error?: string }
       setLoginError(data.error || 'Error de autenticación')
     }
   }

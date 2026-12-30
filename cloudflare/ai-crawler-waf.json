@@ -1,0 +1,31 @@
+{
+  "note": "Apply to votoabierto.org Cloudflare zone AFTER DNS migration from GoDaddy. Do not apply before zone is active.",
+  "ai_bots_protection": {
+    "endpoint": "PUT /zones/{zone_id}/bot_management",
+    "body": {
+      "ai_bots_protection": "block",
+      "crawler_protection": "enabled"
+    }
+  },
+  "custom_waf_rule": {
+    "phase": "http_request_firewall_custom",
+    "description": "Block Meta AI crawlers and unverified AI scrapers while allowing search engines and link previews",
+    "expression": "(lower(http.user_agent) contains \"meta-webindexer\" or lower(http.user_agent) contains \"meta-externalagent\" or lower(http.user_agent) contains \"facebookbot\" or lower(http.user_agent) contains \"gptbot\" or lower(http.user_agent) contains \"claudebot\" or lower(http.user_agent) contains \"bytespider\" or lower(http.user_agent) contains \"ccbot\" or lower(http.user_agent) contains \"amazonbot\" or lower(http.user_agent) contains \"anthropic-ai\" or lower(http.user_agent) contains \"perplexitybot\") and not (lower(http.user_agent) contains \"facebookexternalhit\")",
+    "action": "block"
+  },
+  "apex_redirect_rule": {
+    "phase": "http_request_dynamic_redirect",
+    "description": "307 redirect votoabierto.org -> www.votoabierto.org preserving path and query",
+    "expression": "(http.host eq \"votoabierto.org\")",
+    "action": "redirect",
+    "action_parameters": {
+      "from_value": {
+        "status_code": 307,
+        "target_url": {
+          "expression": "concat(\"https://www.votoabierto.org\", http.request.uri.path)"
+        },
+        "preserve_query_string": true
+      }
+    }
+  }
+}
